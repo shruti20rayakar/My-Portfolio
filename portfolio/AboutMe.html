@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"> 
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+    @import 'https://fonts.googleapis.com/css?family=Montserrat|Open+Sans';
+.navbar-brand {
+  font-family: 'Montserrat', sans-serif;
+  text-transform: uppercase
+}
+
+.navbar .nav {
+  font-family: 'Open Sans', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 1.2rem
+}
+
+.navbar-inverse {
+  background-color: #003300
+}
+
+.navbar-inverse .navbar-nav>.active>a:hover,
+.navbar-inverse .navbar-nav>li>a:hover,
+.navbar-inverse .navbar-nav>li>a:focus {
+  background-color: #002200
+}
+
+.navbar-inverse .navbar-nav>.active>a,
+.navbar-inverse .navbar-nav>.open>a,
+.navbar-inverse .navbar-nav>.open>a,
+.navbar-inverse .navbar-nav>.open>a:hover,
+.navbar-inverse .navbar-nav>.open>a,
+.navbar-inverse .navbar-nav>.open>a:hover,
+.navbar-inverse .navbar-nav>.open>a:focus {
+  background-color: #003300
+}
+
+.dropdown-menu {
+  background-color: #006B00
+}
+
+.dropdown-menu>li>a:hover,
+.dropdown-menu>li>a:focus {
+  background-color: #002200
+}
+
+.navbar-inverse {
+  background-image: none;
+}
+
+.dropdown-menu>li>a:hover,
+.dropdown-menu>li>a:focus {
+  background-image: none;
+}
+
+.navbar-inverse {
+  border-color: #003300
+}
+
+.navbar-inverse .navbar-brand {
+  color: #FFFFFF
+}
+
+.navbar-inverse .navbar-brand:hover {
+  color: #FFCC00
+}
+
+.navbar-inverse .navbar-nav>li>a {
+  color: #FFFFFF
+}
+
+.navbar-inverse .navbar-nav>li>a:hover,
+.navbar-inverse .navbar-nav>li>a:focus {
+  color: #FFCC00
+}
+
+.navbar-inverse .navbar-nav>.active>a,
+.navbar-inverse .navbar-nav>.open>a,
+.navbar-inverse .navbar-nav>.open>a:hover,
+.navbar-inverse .navbar-nav>.open>a:focus {
+  color: #FFCC00
+}
+
+.navbar-inverse .navbar-nav>.active>a:hover,
+.navbar-inverse .navbar-nav>.active>a:focus {
+  color: #FFCC00
+}
+
+.dropdown-menu>li>a {
+  color: #FFFFFF
+}
+
+.dropdown-menu>li>a:hover,
+.dropdown-menu>li>a:focus {
+  color: #FFCC00
+}
+
+.navbar-inverse .navbar-nav>.dropdown>a .caret {
+  border-top-color: #FFFFFF
+}
+
+.navbar-inverse .navbar-nav>.dropdown>a:hover .caret {
+  border-top-color: #FFFFFF
+}
+
+.navbar-inverse .navbar-nav>.dropdown>a .caret {
+  border-bottom-color: #FFFFFF
+}
+
+.navbar-inverse .navbar-nav>.dropdown>a:hover .caret {
+  border-bottom-color: #FFFFFF
+}
+
+.navbar {
+  min-height: 80px;
+}
+
+
+.navbar-brand {
+  padding: 5px 15px;
+  height: 80px;
+}
+
+.navbar-brand img {
+  height: 70px;
+  width: auto;
+}
+
+
+.navbar-nav > li > a {
+  padding-top: 30px;   
+  padding-bottom: 30px;
+  font-size: 14px;     
+}
+
+
+.navbar-nav > li > a:hover,
+.navbar-nav > .active > a {
+  background-color: transparent;
+}
+@media (max-width: 768px) {
+  .navbar {
+    min-height: 60px;
+  }
+
+  .navbar-brand img {
+    height: 45px;
+  }
+
+  .navbar-nav > li > a {
+    padding: 10px 15px;
+  }
+}
+
+
+.navbar-inverse .navbar-nav > li {
+  margin: 0;
+}
+
+.navbar-inverse .navbar-nav > li > a {
+  margin: 0;                
+  border-radius: 0;          
+  background-color: #0B3C8A;
+  color: #fff !important;
+  padding: 30px 18px;
+  transition: all 0.3s ease;
+}
+
+
+.navbar-inverse .navbar-nav > li > a:hover {
+  background-color: #082F6A;
+  box-shadow: inset 0 -3px 0 #ffffff; 
+}
+
+
+.navbar-inverse .navbar-nav > .active > a {
+  background-color: #061F4D;
+}
+.profile-pic {
+      width: 180px;          
+      height: 180px;
+      border-radius: 50%;     
+      object-fit: cover;      
+      border: 3px solid #0d6efd; 
+    }
+    .profile-pic {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+}
+.resume-btn {
+  background-color: #193470;
+  color: #ffffff;
+  border: none;
+  padding: 12px 30px;
+  transition: all 0.3s ease;
+}
+
+.resume-btn:hover {
+  background-color: #0b3678;
+  color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  text-decoration: none;
+}
+.hover-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+.img-border {
+  border: 3px solid #021e5f;
+  padding: 3px;
+  border-radius: 6px;
+}
+
+.footer-link {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: #0d6efd;
+}
+
+.contact-links a {
+  display: block;       
+  color: #ffffff;
+  text-decoration: none;
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.contact-links a i {
+  margin-right: 8px;
+}
+
+.contact-links a:hover {
+  color: #0d6efd;
+}
+.contact-info {
+  margin-left: 15px;
+  line-height: 50px;
+  color: #11479d;
+}
+
+
+.contact-info a {
+  color: #11479d;
+  text-decoration: none;
+}
+
+
+@media (max-width: 767px) {
+  .contact-info {
+    display: block;
+    text-align: center;
+    line-height: 1.6;
+    padding: 10px 0;
+    margin-left: 0;
+  }
+
+  .separator {
+    display: none; 
+  }
+
+  .contact-info span {
+    display: block; 
+  }
+}
+
+</style>
+</head>
+<body>
+    <header class="navbar navbar-inverse navbar-fixed-top bs-docs-nav"
+        role="banner" style="background-color:white; border:1px solid black;">
+  <div class="container">
+
+    
+    <div class="navbar-header">
+      <button class="navbar-toggle" type="button"
+              data-toggle="collapse" data-target="#mainNavbar">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+
+      <a href="./" class="navbar-brand logo">
+        <img src="logo.jpg" alt="logo" style="height:70px;">
+      </a>
+    </div>
+
+    
+    <div class="collapse navbar-collapse" id="mainNavbar">
+
+      <p class="navbar-text contact-info">
+  <span class="glyphicon glyphicon-earphone"></span>
+  <a href="tel:8668361392">8668361392</a>
+  <span class="separator"> | </span>
+  <span class="glyphicon glyphicon-envelope"></span>
+  <a href="mailto:shrutirayakar17@gmail.com">
+    shrutirayakar17@gmail.com
+  </a>
+</p>
+
+      
+
+        <ul class="nav navbar-nav navbar-right">
+  <li class="active"><a href="Home.html">Home</a></li>
+  <li class="active"><a href="AboutMe.html">About Me</a></li>
+  <li class="active"><a href="Project.html">Projects</a></li>
+  <li class="active"><a href="ContactMe.html">Contact Me</a></li>
+</ul>
+
+
+      </ul>
+    </div>
+
+  </div>
+</header>
+<div class="container">
+  <div class="row align-items-center text-center" style="min-height: 100vh;">
+    
+    
+    <div class="col-12 mb-4">
+      <img src="Profile pic.jpeg" 
+           alt="Profile Picture" 
+           class="img-fluid rounded-circle profile-pic" style="margin-top: 250px;">
+    </div>
+    <div class="col-12">
+      <h1 class="fw-bold" style="color:#11479d;">
+        Hello, I'm Shruti Rayakar
+      </h1>
+    </div>
+    <div class="col-12 mt-3">
+      <p class="fs-4" style="color:#11479d;font-size: 30px;">
+        A FullStack Developer with a knack for creating clean and functional code.<br>
+        I enjoy turning ideas into practical applications.
+      </p>
+    </div>
+  </div>
+</div>
+<div class="container-fluid" style="padding:0;">
+  <h1 class="text-center" style="background-color:#021e5f;color:white;padding:20px;">
+    About Me
+  </h1>
+</div>
+<div class="container" style="margin-top:40px;">
+  <div class="row">
+    <div class="col-md-10 col-md-offset-1">
+      <p style="text-align:center; font-size:16px; color:#193470;">
+        I am a dedicated and enthusiastic full stack developer fresher with a strong foundation in programming and web development concepts. I enjoy building responsive websites and simple applications that focus on performance and user experience. I have worked on academic and personal projects that helped me understand real-world development workflows. As a continuous learner, I actively explore new technologies, improve my problem-solving skills, and follow best coding practices. I value clean, structured code and enjoy working in team environments where collaboration and learning go hand in hand. I am comfortable adapting to new tools and environments and take feedback as an opportunity to grow. I am motivated, detail-oriented, and always eager to take on new challenges that help me improve both technically and professionally. I am eager to start my professional journey, contribute positively to an organization, and grow into a confident and skilled software developer.
+      </p>
+    </div>
+  </div>
+</div>
+<div class="text-center" style="margin-top:30px;">
+  <a href="Shruti new cv20.pdf" download class="btn resume-btn btn-lg">
+    <span class="glyphicon glyphicon-download"></span> Download Resume
+  </a>
+</div>
+<div class="container-fluid" style="padding:0;">
+  <h1 class="text-center" style="background-color:#021e5f;color:white;padding:20px;">
+    Skills
+  </h1>
+</div>
+
+<div class="container" style="margin-top:50px;">
+  <h2 class="text-center" style="margin-bottom:40px; color:#11479d;">Technical Skills</h2>
+
+  <div class="row text-center">
+    <div class="col-sm-4">
+      <div class="skill-box" style="padding:20px; border:1px solid #ccc; border-radius:8px; margin-bottom:20px;">
+        <h4 style="color:#11479d;">Frontend Skills</h4>
+        <ul class="list-unstyled" style="margin-top:15px; font-size:16px;">
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>JavaScript</li>
+          <li>Bootstrap 3/4</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-sm-4">
+      <div class="skill-box" style="padding:20px; border:1px solid #ccc; border-radius:8px; margin-bottom:20px;">
+        <h4 style="color:#11479d;">Backend Skills</h4>
+        <ul class="list-unstyled" style="margin-top:15px; font-size:16px;">
+          <li>Java (Core & Servlet)</li>
+          <li>Hibernate</li>
+          <li>Maven</li>
+          <li>Python (Flask/Django)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-sm-4">
+      <div class="skill-box" style="padding:20px; border:1px solid #ccc; border-radius:8px; margin-bottom:20px;">
+        <h4 style="color:#11479d;">Database Skills</h4>
+        <ul class="list-unstyled" style="margin-top:15px; font-size:16px;">
+          <li>MySQL</li>
+          <li>PostgreSQL</li>
+          <li>Oracle</li>
+          <li>H2 Database</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</div>
+<div class="container-fluid" style="padding:0;">
+  <h1 class="text-center" style="background-color:#021e5f;color:white;padding:20px;">
+    Achievements & Certifications
+  </h1>
+</div>
+      <section class="py-5" style="background-color:#f8f9fa;">
+  <div class="container" style="max-width:900px; padding-left:15px; padding-right:15px;">
+
+
+    <div class="row align-items-center justify-content-center mb-5" style="column-gap:50px;">
+      
+      <div class="col-md-6">
+        <div class="p-4 bg-white rounded shadow-sm hover-card">
+          <h5 style="color:#021e5f; font-weight:700;">Java Full Stack Development</h5>
+          <p style="color:#021e5f; font-size:14px; line-height:1.6;">
+            Completed Java Full Stack Certification, gaining hands-on experience in building end-to-end web applications using Java, Spring,Hibernate, HTML, CSS, JavaScript, and databases.
+          </p>
+        </div>
+      </div>
+      
+      <div class="col-md-5">
+        <img src="certi1.jpg" class="img-fluid rounded shadow-sm img-border hover-card" alt="Java Full Stack Certification" style="height:220px; object-fit:cover; width:100%;">
+      </div>
+    </div>
+    
+    <div class="mb-5"></div>
+
+   
+    <div class="row align-items-center justify-content-center mb-5" style="column-gap:50px;">
+   
+      <div class="col-md-6">
+        <div class="p-4 bg-white rounded shadow-sm hover-card">
+          <h5 style="color:#021e5f; font-weight:700;">Python Django Full Stack Development</h5>
+          <p style="color:#021e5f; font-size:14px; line-height:1.6;">
+            Earned certification in Python Django Full Stack Development with a strong foundation in backend, frontend, and database integration.
+          </p>
+        </div>
+      </div>
+      
+      <div class="col-md-5">
+        <img src="certi2.jpg" class="img-fluid rounded shadow-sm img-border hover-card" alt="AWS Certification" style="height:220px; object-fit:cover; width:100%;">
+      </div>
+    </div>
+    
+    <div class="mb-5"></div>
+
+    
+    <div class="row align-items-center justify-content-center mb-5" style="column-gap:50px;">
+     
+      <div class="col-md-6">
+        <div class="p-4 bg-white rounded shadow-sm hover-card">
+          <h5 style="color:#021e5f; font-weight:700;">AI 900:MS Azure AI Fundamentals</h5>
+          <p style="color:#021e5f; font-size:14px; line-height:1.6;">
+           Successfully completed AI-900: Microsoft Azure AI Fundamentals certification, gaining core understanding of AI concepts and Azure AI solutions.
+          </p>
+        </div>
+      </div>
+      
+      <div class="col-md-5">
+        <img src="certi3.jpg" class="img-fluid rounded shadow-sm img-border hover-card" alt="Hackathon Winner" style="height:220px; object-fit:cover; width:100%;">
+      </div>
+    </div>
+
+  </div>
+</section>
+<footer style="background-color:#021e5f; color:white; padding:40px 0 20px;">
+
+  <div class="container">
+    <div class="row">
+
+      
+      <div class="col-md-4 text-center text-md-start mb-4">
+        <img src="logo.jpg" alt="Logo" style="height:60px; margin-bottom:10px;">
+        <p style="font-size:14px; line-height:1.6; color:#f0f0f0;">
+          Passionate Software Developer building modern and responsive web applications.
+        </p>
+      </div>
+
+     
+      <div class="col-md-4 text-center mb-4">
+        <h5 style="font-weight:700; margin-bottom:15px;">Quick Links</h5>
+        <ul class="list-unstyled" style="line-height:2;">
+          <li><a href="#home" class="footer-link">Home</a></li>
+          <li><a href="#about" class="footer-link">About</a></li>
+          <li><a href="#projects" class="footer-link">Projects</a></li>
+          <li><a href="#contact" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+
+      
+      <div class="col-md-4 text-center text-md-end mb-4">
+        <h5 style="font-weight:700; margin-bottom:15px;">Contact</h5>
+
+        <div class="contact-links">
+          <a href="https://www.linkedin.com/in/shruti-rayakar-728357252/" target="_blank">
+            <i class="fab fa-linkedin"></i> Shruti Rayakar
+          </a>
+
+          <a href="https://github.com/shruti20rayakar" target="_blank">
+            <i class="fab fa-github"></i> shruti20rayakar
+          </a>
+
+          <a href="mailto:shrutirayakar17@gmail.com">
+            <i class="fas fa-envelope"></i> shrutirayakar17@gmail.com
+          </a>
+
+          <a href="tel:+918668361392">
+            <i class="fas fa-phone"></i> 8668361392
+          </a>
+        </div>
+      </div>
+
+    </div>
+    <hr style="border-color:rgba(255,255,255,0.3);">
+
+    
+    <div class="text-center" style="font-size:14px;">
+      © 2026 Shruti Rayakar. All Rights Reserved.
+    </div>
+
+  </div>
+</footer>
+<section id="home"></section>
+
+<section id="about"></section>
+
+<section id="projects"></section>
+
+<section id="contact"></section>
+
+      
+
+        
+   
+
+    
+
+
+ 
+  
+
+      
+
+     
+       
+      
+    
+
+    
+    
+    
+
+
+
+    
+       
+    
+    
+
+
+</body>
+</html>

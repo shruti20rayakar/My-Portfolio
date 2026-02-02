@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Document</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"> 
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+    @import 'https://fonts.googleapis.com/css?family=Montserrat|Open+Sans';
+.navbar-brand {
+  font-family: 'Montserrat', sans-serif;
+  text-transform: uppercase
+}
+
+.navbar .nav {
+  font-family: 'Open Sans', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 1.2rem
+}
+
+.navbar-inverse {
+  background-color: #003300
+}
+
+.navbar-inverse .navbar-nav>.active>a:hover,
+.navbar-inverse .navbar-nav>li>a:hover,
+.navbar-inverse .navbar-nav>li>a:focus {
+  background-color: #002200
+}
+
+.navbar-inverse .navbar-nav>.active>a,
+.navbar-inverse .navbar-nav>.open>a,
+.navbar-inverse .navbar-nav>.open>a,
+.navbar-inverse .navbar-nav>.open>a:hover,
+.navbar-inverse .navbar-nav>.open>a,
+.navbar-inverse .navbar-nav>.open>a:hover,
+.navbar-inverse .navbar-nav>.open>a:focus {
+  background-color: #003300
+}
+
+.dropdown-menu {
+  background-color: #006B00
+}
+
+.dropdown-menu>li>a:hover,
+.dropdown-menu>li>a:focus {
+  background-color: #002200
+}
+
+.navbar-inverse {
+  background-image: none;
+}
+
+.dropdown-menu>li>a:hover,
+.dropdown-menu>li>a:focus {
+  background-image: none;
+}
+
+.navbar-inverse {
+  border-color: #003300
+}
+
+.navbar-inverse .navbar-brand {
+  color: #FFFFFF
+}
+
+.navbar-inverse .navbar-brand:hover {
+  color: #FFCC00
+}
+
+.navbar-inverse .navbar-nav>li>a {
+  color: #FFFFFF
+}
+
+.navbar-inverse .navbar-nav>li>a:hover,
+.navbar-inverse .navbar-nav>li>a:focus {
+  color: #FFCC00
+}
+
+.navbar-inverse .navbar-nav>.active>a,
+.navbar-inverse .navbar-nav>.open>a,
+.navbar-inverse .navbar-nav>.open>a:hover,
+.navbar-inverse .navbar-nav>.open>a:focus {
+  color: #FFCC00
+}
+
+.navbar-inverse .navbar-nav>.active>a:hover,
+.navbar-inverse .navbar-nav>.active>a:focus {
+  color: #FFCC00
+}
+
+.dropdown-menu>li>a {
+  color: #FFFFFF
+}
+
+.dropdown-menu>li>a:hover,
+.dropdown-menu>li>a:focus {
+  color: #FFCC00
+}
+
+.navbar-inverse .navbar-nav>.dropdown>a .caret {
+  border-top-color: #FFFFFF
+}
+
+.navbar-inverse .navbar-nav>.dropdown>a:hover .caret {
+  border-top-color: #FFFFFF
+}
+
+.navbar-inverse .navbar-nav>.dropdown>a .caret {
+  border-bottom-color: #FFFFFF
+}
+
+.navbar-inverse .navbar-nav>.dropdown>a:hover .caret {
+  border-bottom-color: #FFFFFF
+}
+
+.navbar {
+  min-height: 80px;
+}
+
+
+.navbar-brand {
+  padding: 5px 15px;
+  height: 80px;
+}
+
+.navbar-brand img {
+  height: 70px;
+  width: auto;
+}
+
+
+.navbar-nav > li > a {
+  padding-top: 30px;   
+  padding-bottom: 30px;
+  font-size: 14px;     
+}
+
+
+.navbar-nav > li > a:hover,
+.navbar-nav > .active > a {
+  background-color: transparent;
+}
+@media (max-width: 768px) {
+  .navbar {
+    min-height: 60px;
+  }
+
+  .navbar-brand img {
+    height: 45px;
+  }
+
+  .navbar-nav > li > a {
+    padding: 10px 15px;
+  }
+}
+
+
+.navbar-inverse .navbar-nav > li {
+  margin: 0;
+}
+
+.navbar-inverse .navbar-nav > li > a {
+  margin: 0;                
+  border-radius: 0;          
+  background-color: #0B3C8A;
+  color: #fff !important;
+  padding: 30px 18px;
+  transition: all 0.3s ease;
+}
+
+
+.navbar-inverse .navbar-nav > li > a:hover {
+  background-color: #082F6A;
+  box-shadow: inset 0 -3px 0 #ffffff; 
+}
+
+
+.navbar-inverse .navbar-nav > .active > a {
+  background-color: #061F4D;
+}
+  .carousel, .carousel-inner {
+  height: 100vh; /* full screen */
+}
+
+.carousel-inner .item {
+  height: 100vh;
+  background-size: cover; /* scale image */
+  background-position: center; /* center */
+  background-repeat: no-repeat;
+}
+
+.carousel-caption {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #fff;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+  max-width: 800px;
+}
+
+.carousel-caption h1 { font-size: 50px; font-weight: bold; margin-bottom: 15px; }
+.carousel-caption p { font-size: 18px; margin-bottom: 25px; }
+
+.carousel-caption .btn {
+  padding: 10px 25px;
+  font-size: 16px;
+  margin: 5px;
+  background-color: #11479d;
+  border: none;
+  color: #fff;
+}
+
+.carousel-caption .btn:hover {
+  background-color: #0d3c7d;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .carousel-caption h1 { font-size: 28px; }
+  .carousel-caption p { font-size: 14px; }
+  .carousel-caption .btn { font-size: 14px; padding: 8px 20px; }
+}
+.home-section {
+      padding: 60px 15px; /* reduced vertical space */
+      background: #f5f5f5;
+      text-align: center;
+    }
+    .home-section h1 {
+      font-size: 48px;
+      font-weight: 700;
+      color: #11479d;
+      margin-bottom: 20px;
+    }
+    .home-section p {
+      font-size: 18px;
+      max-width: 600px;
+      margin: 0 auto;
+      color: #333;
+    }
+    .about-section {
+  padding: 40px 0;
+}
+
+.about-img {
+  width: 170px;
+  height: 170px;
+  object-fit: cover;
+  border: 3px solid #11479d;
+  margin-bottom: 15px;
+}
+
+.about-section h2 {
+  color: #11479d;
+  font-weight: 700;
+}
+.projects-section {
+  padding: 50px 0;
+  background-color: #f7f7f7;
+}
+
+.projects-section h2 {
+  font-weight: 700;
+  color: #11479d;
+  margin-bottom: 5px;
+}
+
+.projects-subtitle {
+  color: #555;
+  margin-bottom: 40px;
+}
+
+.project-card {
+  background: #ffffff;
+  padding: 15px;
+  text-align: center;
+  margin-bottom: 30px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.project-card img {
+  margin-bottom: 15px;
+  border-radius: 4px;
+}
+
+.project-card h4 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  font-size: 14px;
+  color: #666;
+}
+.cta-section {
+  padding: 50px 15px;
+  background-color: #11479d;
+  color: #ffffff;
+}
+
+.cta-section h2 {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.cta-section p {
+  margin-bottom: 25px;
+  font-size: 16px;
+}
+
+.cta-btn {
+  margin: 5px;
+}
+.footer-link {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: #0d6efd;
+}
+
+.contact-links a {
+  display: block;       
+  color: #ffffff;
+  text-decoration: none;
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.contact-links a i {
+  margin-right: 8px;
+}
+
+.contact-links a:hover {
+  color: #0d6efd;
+}
+
+</style>
+</head>
+<body>
+  <header class="navbar navbar-inverse navbar-fixed-top bs-docs-nav"
+        role="banner" style="background-color:white; border:1px solid black;">
+  <div class="container">
+
+    <!-- Navbar header -->
+    <div class="navbar-header">
+      <button class="navbar-toggle" type="button"
+              data-toggle="collapse" data-target="#mainNavbar">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+
+      <a href="./" class="navbar-brand logo">
+        <img src="logo.jpg" alt="logo" style="height:70px;">
+      </a>
+    </div>
+
+    
+    <div class="collapse navbar-collapse" id="mainNavbar">
+
+      <p class="navbar-text contact-info">
+  <span class="glyphicon glyphicon-earphone"></span>
+  <a href="tel:8668361392">8668361392</a>
+  <span class="separator"> | </span>
+  <span class="glyphicon glyphicon-envelope"></span>
+  <a href="mailto:shrutirayakar17@gmail.com">
+    shrutirayakar17@gmail.com
+  </a>
+</p>
+
+      
+
+  <ul class="nav navbar-nav navbar-right">
+  <li class="active"><a href="#">Home</a></li>
+  <li class="active"><a href="AboutMe.html">About Me</a></li>
+  <li class="active"><a href="Project.html">Projects</a></li>
+  <li class="active"><a href="ContactMe.html">Contact Me</a></li>
+</ul>
+
+
+      </ul>
+    </div>
+
+  </div>
+</header>
+
+<div id="developerCarousel" class="carousel slide" data-ride="carousel">
+
+  <!-- Indicators -->
+  <ol class="carousel-indicators">
+    <li data-target="#developerCarousel" data-slide-to="0" class="active"></li>
+    <li data-target="#developerCarousel" data-slide-to="1"></li>
+    <li data-target="#developerCarousel" data-slide-to="2"></li>
+  </ol>
+
+  <div class="carousel-inner">
+    <div class="item active" style="background-image: url('pic.jpg');">
+      <div class="carousel-caption">
+        <h1>Software Developer</h1>
+        <p>Building modern, efficient, and scalable software solutions.</p>
+      </div>
+    </div>
+    <div class="item" style="background-image: url('pic2.jpeg');">
+      <div class="carousel-caption">
+        <h1>Front-End & Back-End</h1>
+        <p>Designing responsive interfaces and robust server-side systems for full-stack solutions.</p>
+      </div>
+    </div>  
+    <div class="item" style="background-image: url('pic3.jpeg');">
+      <div class="carousel-caption">
+        <h1>Contact Me</h1>
+        <p>Let’s collaborate! Reach out for freelance or full-time opportunities.</p>
+      </div>
+    </div>
+
+  </div>
+  <a class="left carousel-control" href="#developerCarousel" data-slide="prev">
+    <span class="glyphicon glyphicon-chevron-left"></span>
+  </a>
+  <a class="right carousel-control" href="#developerCarousel" data-slide="next">
+    <span class="glyphicon glyphicon-chevron-right"></span>
+  </a>
+</div>
+<section class="home-section">
+    <h1>Welcome to My Portfolio</h1>
+    <p>
+      I am a passionate software developer focused on creating efficient, user friendly applications. 
+    </p>
+  </section>
+  <section class="about-section">
+  <div class="container">
+    <div class="row">
+
+      
+      <div class="col-sm-4 text-center">
+        <img src="Profile pic.jpeg" class="img-circle about-img" alt="Profile">
+      </div>
+
+      
+      <div class="col-sm-8">
+        <h2>About Me</h2>
+
+        <p>
+          A passionate full stack developer focused on building clean and
+          user-friendly web applications,skilled in modern web technologies with an interest in solving
+            real-world problems through code.
+        </p>
+
+       
+        <a href="AboutMe.html" class="btn btn-primary">
+          Read More
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section id="projects" class="projects-section">
+  <div class="container">
+
+    <div class="row">
+      <div class="col-sm-12 text-center">
+        <h2>Projects</h2>
+        <p class="projects-subtitle">Some of my recent work</p>
+      </div>
+    </div>
+
+    <div class="row">
+
+      
+      <div class="col-sm-4">
+        <div class="project-card">
+          <img src="img1.png" class="img-responsive" alt="Weather App">
+          <h4>Software Company Website</h4>
+          <p>User friendly interfaces with clean UI.</p>
+          <a href="Softwarecompany1.html" class="btn btn-primary btn-sm">View Project</a>
+        </div>
+      </div>
+
+      
+      <div class="col-sm-4">
+        <div class="project-card">
+          <img src="img2.png" class="img-responsive" alt="Portfolio Website">
+          <h4>Yashodhan Website</h4>
+          <p>Website created using HTML, CSS and Bootstrap.</p>
+          <a href="Yashodhan1.html" class="btn btn-primary btn-sm">View Project</a>
+        </div>
+      </div>
+
+      
+      <div class="col-sm-4">
+        <div class="project-card">
+          <img src="img4.png" class="img-responsive" alt="Task Manager">
+          <h4>Netflix Website</h4>
+          <p>Created netflix clone using Html,Css,Bootstrap</p>
+          <a href="netflix.html" class="btn btn-primary btn-sm">View Project</a>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<section class="cta-section" style="background-color: #0d3c7d;">
+  <div class="container text-center">
+    <h2>Interested in working together?</h2>
+    <p>Let’s build something great together.</p>
+
+    <a href="ContactMe.html" class="btn btn-primary cta-btn">
+      Contact Me
+    </a>
+    <a href="Shruti new cv20.pdf" class="btn btn-default cta-btn" download>
+      Download Resume
+    </a>
+  </div>
+</section>
+<footer style="background-color:#021e5f; color:white; padding:40px 0 20px;;">
+
+  <div class="container">
+    <div class="row">
+
+      
+      <div class="col-md-4 text-center text-md-start mb-4">
+        <img src="logo.jpg" alt="Logo" style="height:60px; margin-bottom:10px;">
+        <p style="font-size:14px; line-height:1.6; color:#f0f0f0;">
+          Passionate Software Developer building modern and responsive web applications.
+        </p>
+      </div>
+
+     
+      <div class="col-md-4 text-center mb-4">
+        <h5 style="font-weight:700; margin-bottom:15px;">Quick Links</h5>
+        <ul class="list-unstyled" style="line-height:2;">
+          <li><a href="#home" class="footer-link">Home</a></li>
+          <li><a href="#about" class="footer-link">About</a></li>
+          <li><a href="#projects" class="footer-link">Projects</a></li>
+          <li><a href="#contact" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+
+      
+      <div class="col-md-4 text-center text-md-end mb-4">
+        <h5 style="font-weight:700; margin-bottom:15px;">Contact</h5>
+
+        <div class="contact-links">
+          <a href="https://www.linkedin.com/in/shruti-rayakar-728357252/" target="_blank">
+            <i class="fab fa-linkedin"></i> Shruti Rayakar
+          </a>
+
+          <a href="https://github.com/shruti20rayakar" target="_blank">
+            <i class="fab fa-github"></i> shruti20rayakar
+          </a>
+
+          <a href="mailto:shrutirayakar17@gmail.com">
+            <i class="fas fa-envelope"></i> shrutirayakar17@gmail.com
+          </a>
+
+          <a href="tel:+918668361392">
+            <i class="fas fa-phone"></i> 8668361392
+          </a>
+        </div>
+      </div>
+
+    </div>
+    <hr style="border-color:rgba(255,255,255,0.3);">
+
+    
+    <div class="text-center" style="font-size:14px;">
+      © 2026 Shruti Rayakar. All Rights Reserved.
+    </div>
+
+  </div>
+</footer>
+<section id="home"></section>
+
+<section id="about"></section>
+
+<section id="projects"></section>
+
+<section id="contact"></section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

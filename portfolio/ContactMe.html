@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"> 
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+     @import 'https://fonts.googleapis.com/css?family=Montserrat|Open+Sans';
+.navbar-brand {
+  font-family: 'Montserrat', sans-serif;
+  text-transform: uppercase
+}
+
+.navbar .nav {
+  font-family: 'Open Sans', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 1.2rem
+}
+
+.navbar-inverse {
+  background-color: #003300
+}
+
+.navbar-inverse .navbar-nav>.active>a:hover,
+.navbar-inverse .navbar-nav>li>a:hover,
+.navbar-inverse .navbar-nav>li>a:focus {
+  background-color: #002200
+}
+
+.navbar-inverse .navbar-nav>.active>a,
+.navbar-inverse .navbar-nav>.open>a,
+.navbar-inverse .navbar-nav>.open>a,
+.navbar-inverse .navbar-nav>.open>a:hover,
+.navbar-inverse .navbar-nav>.open>a,
+.navbar-inverse .navbar-nav>.open>a:hover,
+.navbar-inverse .navbar-nav>.open>a:focus {
+  background-color: #003300
+}
+
+.dropdown-menu {
+  background-color: #006B00
+}
+
+.dropdown-menu>li>a:hover,
+.dropdown-menu>li>a:focus {
+  background-color: #002200
+}
+
+.navbar-inverse {
+  background-image: none;
+}
+
+.dropdown-menu>li>a:hover,
+.dropdown-menu>li>a:focus {
+  background-image: none;
+}
+
+.navbar-inverse {
+  border-color: #003300
+}
+
+.navbar-inverse .navbar-brand {
+  color: #FFFFFF
+}
+
+.navbar-inverse .navbar-brand:hover {
+  color: #FFCC00
+}
+
+.navbar-inverse .navbar-nav>li>a {
+  color: #FFFFFF
+}
+
+.navbar-inverse .navbar-nav>li>a:hover,
+.navbar-inverse .navbar-nav>li>a:focus {
+  color: #FFCC00
+}
+
+.navbar-inverse .navbar-nav>.active>a,
+.navbar-inverse .navbar-nav>.open>a,
+.navbar-inverse .navbar-nav>.open>a:hover,
+.navbar-inverse .navbar-nav>.open>a:focus {
+  color: #FFCC00
+}
+
+.navbar-inverse .navbar-nav>.active>a:hover,
+.navbar-inverse .navbar-nav>.active>a:focus {
+  color: #FFCC00
+}
+
+.dropdown-menu>li>a {
+  color: #FFFFFF
+}
+
+.dropdown-menu>li>a:hover,
+.dropdown-menu>li>a:focus {
+  color: #FFCC00
+}
+
+.navbar-inverse .navbar-nav>.dropdown>a .caret {
+  border-top-color: #FFFFFF
+}
+
+.navbar-inverse .navbar-nav>.dropdown>a:hover .caret {
+  border-top-color: #FFFFFF
+}
+
+.navbar-inverse .navbar-nav>.dropdown>a .caret {
+  border-bottom-color: #FFFFFF
+}
+
+.navbar-inverse .navbar-nav>.dropdown>a:hover .caret {
+  border-bottom-color: #FFFFFF
+}
+
+.navbar {
+  min-height: 80px;
+}
+
+
+.navbar-brand {
+  padding: 5px 15px;
+  height: 80px;
+}
+
+.navbar-brand img {
+  height: 70px;
+  width: auto;
+}
+
+
+.navbar-nav > li > a {
+  padding-top: 30px;   
+  padding-bottom: 30px;
+  font-size: 14px;     
+}
+
+
+.navbar-nav > li > a:hover,
+.navbar-nav > .active > a {
+  background-color: transparent;
+}
+@media (max-width: 768px) {
+  .navbar {
+    min-height: 60px;
+  }
+
+  .navbar-brand img {
+    height: 45px;
+  }
+
+  .navbar-nav > li > a {
+    padding: 10px 15px;
+  }
+}
+
+
+.navbar-inverse .navbar-nav > li {
+  margin: 0;
+}
+
+.navbar-inverse .navbar-nav > li > a {
+  margin: 0;                
+  border-radius: 0;          
+  background-color: #0B3C8A;
+  color: #fff !important;
+  padding: 30px 18px;
+  transition: all 0.3s ease;
+}
+
+
+.navbar-inverse .navbar-nav > li > a:hover {
+  background-color: #082F6A;
+  box-shadow: inset 0 -3px 0 #ffffff; 
+}
+
+
+.navbar-inverse .navbar-nav > .active > a {
+  background-color: #061F4D;
+}
+img {
+  max-width: 90%; 
+  height: auto;   
+}
+.footer-link {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: #0d6efd;
+}
+
+.contact-links a {
+  display: block;       
+  color: #ffffff;
+  text-decoration: none;
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.contact-links a i {
+  margin-right: 8px;
+}
+
+.contact-links a:hover {
+  color: #0d6efd;
+}
+
+.contact-info a {
+  color: #11479d;
+  text-decoration: none;
+}
+
+
+@media (max-width: 767px) {
+  .contact-info {
+    display: block;
+    text-align: center;
+    line-height: 1.6;
+    padding: 10px 0;
+    margin-left: 0;
+  }
+
+  .separator {
+    display: none; 
+  }
+
+  .contact-info span {
+    display: block; 
+  }
+}
+</style>
+</head>
+<body>
+    <header class="navbar navbar-inverse navbar-fixed-top bs-docs-nav"
+        role="banner" style="background-color:white; border:1px solid black;">
+  <div class="container">
+
+    
+    <div class="navbar-header">
+      <button class="navbar-toggle" type="button"
+              data-toggle="collapse" data-target="#mainNavbar">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+
+      <a href="./" class="navbar-brand logo">
+        <img src="logo.jpg" alt="logo" style="height:70px;">
+      </a>
+    </div>
+
+    
+    <div class="collapse navbar-collapse" id="mainNavbar">
+
+      <p class="navbar-text contact-info" style="margin-top: 10px;">
+  <span class="glyphicon glyphicon-earphone"></span>
+  <a href="tel:8668361392">8668361392</a>
+  <span class="separator"> | </span>
+  <span class="glyphicon glyphicon-envelope"></span>
+  <a href="mailto:shrutirayakar17@gmail.com">
+    shrutirayakar17@gmail.com
+  </a>
+</p>
+      
+
+        <ul class="nav navbar-nav navbar-right">
+  <li class="active"><a href="Home.html">Home</a></li>
+  <li class="active"><a href="AboutMe.html">About Me</a></li>
+  <li class="active"><a href="Profile pic.jpeg">Projects</a></li>
+  <li class="active"><a href="ContactMe.html">Contact Me</a></li>
+</ul>
+      </ul>
+    </div>
+
+  </div>
+</header>
+
+<div class="container-fluid" style="height: 300px;margin-top: 130px;">
+  <div class="row h-100 d-flex justify-content-center align-items-center">
+    <div class="col-md-12 text-center">
+      <img src="https://cdn.pixabay.com/photo/2024/05/20/13/28/ai-generated-8775232_1280.png" 
+           style="width: 40%; height: 200px;" alt="AI Image">
+    </div>
+  </div>
+</div>
+<div class="container-fluid" style="padding:0;margin-bottom: 20px;">
+  <h1 class="text-center" style="background-color:#021e5f;color:white;padding:20px;">
+    Contact Me
+  </h1>
+</div>
+
+<div class="container py-5">
+  <div class="row g-4">
+
+    
+    <div class="col-md-4">
+      <div class="contact-card text-center p-4 h-100">
+        <a href="tel:8668361392" class="icon-link mb-3 d-block">
+          <i class="fa fa-phone" aria-hidden="true" style="color: #082F6A;"></i>
+        </a>
+        <h5 class="mt-2" style="color: #082F6A;">Phone</h5>
+        <p style="color: black;font-style: bold;">8668361392</p>
+      </div>
+    </div>
+
+    
+    <div class="col-md-4">
+      <div class="contact-card text-center p-4 h-100">
+        <a href="mailto:shrutirayakar17@gmail.com" class="icon-link mb-3 d-block">
+          <i class="fa fa-envelope" aria-hidden="true" style="color: #082F6A;"></i>
+        </a>
+        <h5 class="mt-2" style="color: #0B3C8A;">Email</h5>
+        <p style="color: black;font-style: bold;">shrutirayakar17@gmail.com</p>
+      </div>
+    </div>
+
+    
+    <div class="col-md-4">
+      <div class="contact-card text-center p-4 h-100">
+        <i class="fa fa-map-marker mb-3" aria-hidden="true" style="color: #082F6A;"></i>
+        <h5 class="mt-2" style="color: #0B3C8A;">Address</h5>
+        <p style="color: black;font-style: bold;">8th lane Rajarampuri,Kolhapur,Maharashtra</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+<section class="map-section">
+  <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2589.5960024547744!2d74.24348952302128!3d16.694390562436414!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc1003c263e0f8f%3A0xfd372c21493cbe7f!2s8th%20Ln%2C%20Poorvarang%2C%20Rajarampuri%2C%20Kolhapur%2C%20Maharashtra%20416008!5e0!3m2!1sen!2sin!4v1769872189295!5m2!1sen!2sin" 
+    style="border:0; width:100%; height:300px; display:block;" 
+    allowfullscreen="" 
+    loading="lazy" 
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</section>
+<form action="https://formspree.io/f/mdazrbkb"
+  method="POST">
+<section class="contact-section py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-3" style="color: #11479d;font-style: bold;">Contact Me</h2>
+    <p class="text-center mb-4 text-muted" style="color: #002200;">Send me a message and I'll get back to you shortly.</p>
+
+    <form action="#" method="post" class="row g-3">
+      <div class="col-md-6">
+        <label for="name" class="form-label">Name</label>
+        <input type="text" class="form-control" id="name" name="name" placeholder="Your Name" required>
+      </div>
+
+      <div class="col-md-6">
+        <label for="email" class="form-label">Email</label>
+        <input type="email" class="form-control" id="email" name="email" placeholder="Your Email" required>
+      </div>
+
+      <div class="col-12">
+        <label for="subject" class="form-label">Subject</label>
+        <input type="text" class="form-control" id="subject" name="subject" placeholder="Subject">
+      </div>
+
+      <div class="col-12">
+        <label for="message" class="form-label">Message</label>
+        <textarea class="form-control" id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+      </div>
+
+      <div class="col-12 text-center">
+        <button type="submit" class="btn btn-primary px-5" style="color: white;background-color: #021e5f ;margin-top: 1px;">Send Message</button>
+      </div>
+    </form>
+  </div>
+</section>
+</form>
+<footer style="background-color:#021e5f; color:white; padding:40px 0 20px;margin-top: 5px;">
+
+  <div class="container">
+    <div class="row">
+       <div class="col-md-4 text-center text-md-start mb-4">
+        <img src="logo.jpg" alt="Logo" style="height:60px; margin-bottom:10px;">
+        <p style="font-size:14px; line-height:1.6; color:#f0f0f0;">
+          Passionate Software Developer building modern and responsive web applications.
+        </p>
+      </div>
+      <div class="col-md-4 text-center mb-4">
+        <h5 style="font-weight:700; margin-bottom:15px;">Quick Links</h5>
+        <ul class="list-unstyled" style="line-height:2;">
+          <li><a href="#home" class="footer-link">Home</a></li>
+          <li><a href="#about" class="footer-link">About</a></li>
+          <li><a href="#projects" class="footer-link">Projects</a></li>
+          <li><a href="#contact" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+      
+      <div class="col-md-4 text-center text-md-end mb-4">
+        <h5 style="font-weight:700; margin-bottom:15px;">Contact</h5>
+
+        <div class="contact-links">
+          <a href="https://www.linkedin.com/in/shruti-rayakar-728357252/" target="_blank">
+            <i class="fab fa-linkedin"></i> Shruti Rayakar
+          </a>
+
+          <a href="https://github.com/shruti20rayakar" target="_blank">
+            <i class="fab fa-github"></i> shruti20rayakar
+          </a>
+
+          <a href="mailto:shrutirayakar17@gmail.com">
+            <i class="fas fa-envelope"></i> shrutirayakar17@gmail.com
+          </a>
+
+          <a href="tel:+918668361392">
+            <i class="fas fa-phone"></i> 8668361392
+          </a>
+        </div>
+      </div>
+    </div>
+    <hr style="border-color:rgba(255,255,255,0.3);">
+
+    
+    <div class="text-center" style="font-size:14px;">
+      © 2026 Shruti Rayakar. All Rights Reserved.
+    </div>
+
+  </div>
+</footer>
+<section id="home"></section>
+
+<section id="about"></section>
+
+<section id="projects"></section>
+
+<section id="contact"></section>
+    
+</body>
+</html>
